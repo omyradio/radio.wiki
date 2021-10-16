@@ -4,4 +4,5 @@ status:
 \# systemctl status radio_withpw-liquidsoap.service 
 
 restart:
-\# systemctl restart radio_withpw-liquidsoap.service 
+\# systemctl stop radio_withpw-liquidsoap.service 
+\# systemctl start radio_withpw-liquidsoap.service 
